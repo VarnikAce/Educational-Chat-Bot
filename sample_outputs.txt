@@ -1,0 +1,18 @@
+Enter your question: Explain Newton laws
+
+🔹 Zero-Shot Response:
+Newton's laws describe motion: First law (inertia), Second law (F=ma), and Third law (action-reaction).
+
+🔹 Few-Shot Response:
+Example-based explanation:
+Example 1: Gravity pulls objects toward Earth.
+Example 2: Plants use sunlight to make food (photosynthesis).
+Similarly, Explain Newton laws can be understood using examples and context for better clarity.
+
+🔹 Chain-of-Thought Response:
+Step-by-step explanation:
+Step 1: First Law – An object stays at rest or in motion unless acted upon.
+Step 2: Second Law – Force equals mass times acceleration (F = ma).
+Step 3: Third Law – Every action has an equal and opposite reaction.
+
+Final Answer: Newton's laws explain how objects move and interact with forces.
